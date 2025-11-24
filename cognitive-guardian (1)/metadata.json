@@ -1,0 +1,7 @@
+{
+  "name": "Cognitive Guardian",
+  "description": "A warm, professional AI companion app for Alzheimer's patients, caregivers, and institutions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
