@@ -427,7 +427,7 @@ export const CaregiverDashboard: React.FC<Props> = ({ onBack }) => {
                                 <AlertTriangle className="w-4 h-4 text-red-500 mt-0.5" />
                                 <div>
                                     <p className="text-sm font-bold text-gray-800">夜间异常活动</p>
-                                    <p className="text-xs text-gray-500 mt-1">昨晚 02:30 起床活动 > 20分钟</p>
+                                    <p className="text-xs text-gray-500 mt-1">昨晚 02:30 起床活动 → 20分钟</p>
                                 </div>
                             </div>
                         </div>
